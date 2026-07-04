@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Now - Soomaali Fitnes</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+  <header>
+    <h1>SOOMAALI FITNES</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="Gellery.html">Classes</a>
+      <a href="membership.html">Membership</a>
+      <a href="join.html">Join</a>
+      <a href="about.html">About</a>
+      <a href="help.html">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Sign up form</h2>
+    <form action="#" method="post">
+
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" minlength="8" required>
+
+      <label for="plan">Choose your plan</label>
+      <select id="plan" name="plan" required>
+        <option value="">-- select --</option>
+        <option value="basic">Basic</option>
+        <option value="standard">Standard</option>
+        <option value="premium">Premium</option>
+      </select>
+
+      <p>Gender</p>
+      <input type="radio" id="male" name="gender" value="male" checked>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <p>Classes you're interested in</p>
+      <input type="checkbox" id="hiit" name="class" value="hiit">
+      <label for="hiit">HIIT</label>
+      <input type="checkbox" id="boxing" name="class" value="boxing">
+      <label for="boxing">Boxing</label>
+
+      <label for="goals">Tell us your goal</label>
+      <textarea id="goals" name="goals" rows="4"></textarea>
+
+      <button type="submit">Submit</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>Soomaali Fitnes - Maka Al Mukarama Road, Mogadishu</p>
+    <p>info@soomaalifitnes.so</p>
+  </footer>
+
+</body>
+</html>
